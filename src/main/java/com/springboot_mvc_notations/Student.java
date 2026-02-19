@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 public class Student {
 
     private int id = 1;
-    private String name = "Bharadwaj";
+    private String name = "dhanvanth";
     private String gender = "Male";
 
     @Autowired
